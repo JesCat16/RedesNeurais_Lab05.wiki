@@ -32,7 +32,7 @@
 
 ***
 
-## Arquitetura 3:
+## Arquitetura 3 - melhor arquitetura:
 * Camadas escondidas:  (20, 20, 10, 10)
 * Total de iterações:  500
 
