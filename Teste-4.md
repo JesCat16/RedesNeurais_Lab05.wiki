@@ -18,9 +18,9 @@ Iterações: 2000 <br>
 Camadas: 15, 5 <br>
 
 ### Melhor resultado: Execução 08
-Desvio padrão dos melhores erros: 0.026096604679880064
-Média dos melhores erros: 0.025934369051822483
-Melhor erro: 0.0002789169896253771
+Desvio padrão dos melhores erros: 0.026096604679880064<br>
+Média dos melhores erros: 0.025934369051822483<br>
+Melhor erro: 0.0002789169896253771<br>
 ![image](https://github.com/user-attachments/assets/4da972b6-0aaf-4dad-a351-980dca60faa1)
 
 
