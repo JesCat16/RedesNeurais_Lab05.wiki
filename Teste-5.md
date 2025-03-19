@@ -1,7 +1,7 @@
 
 ***
 
-## Arquitetura 1:
+## Arquitetura 1 - a melhor:
 * Camadas escondidas:  (90, 80, 70, 60, 50, 40, 30, 20, 10)
 * Total de iterações:  5000
 
